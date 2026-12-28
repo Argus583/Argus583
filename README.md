@@ -1,91 +1,54 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1a1b27,100:58a6ff&amp;height=180&amp;section=header&amp;text=Hey%2C%20I%20am%20Sultan&amp;fontSize=45&amp;fontColor=ffffff&amp;fontAlignY=40" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:58a6ff&height=160&section=header&text=Sultanbek%20Talantbekov&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Android+%26+Mobile+Developer;Fullstack+Web+Developer;Firebase+%7C+Java+%7C+JavaScript;Building+products+from+Kyrgyzstan+🇰🇬)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Cybersecurity+%C2%B7+Log+Analysis+%C2%B7+Attack+Detection;Mobile+Developer+(Android+%C2%B7+Flutter);AI+%2F+Automation+Engineer)](https://git.io/typing-svg)
 
 [![Email](https://img.shields.io/badge/it.kg.ts@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:it.kg.ts@gmail.com)
-[![GitHub](https://img.shields.io/badge/Argus583-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Argus583)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Argus583&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
----
+### 👋 About me
 
-### 🛠 Tech Stack
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=java,androidstudio,firebase,js,html,css,python&theme=dark)](https://skillicons.dev)
-
-<br/>
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
-
-</div>
+- 🎓 Informatics and Computer Engineering graduate, Kyrgyz State Technical University (2026)
+- 🔐 Focusing on **cybersecurity**: web attack detection, log analysis, OWASP Top 10, MITRE ATT&CK
+- 💼 AI / Automation Engineer at Softjol: AI agents, Flutter apps, backend integrations
+- 📄 Publication: *Digital Platform for Agricultural Trade*, KSTU conference proceedings, 2026
+- 🌍 Kyrgyz · Russian · English (B2) · Italian (A1)
 
 ---
 
-### 📊 GitHub Stats
+### 🚀 Featured projects
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Argus583&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Argus583&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Argus583&amp;theme=tokyonight&amp;hide_border=true&amp;date_format=j%20M%5B%20Y%5D" width="495"/>
-
-</div>
-
----
-
-### 💬 Quote of the Day
-
-<div align="center">
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
-
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Argus583/Argus583/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Argus583/Argus583/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Argus583/Argus583/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
-
-### 🚀 Projects
-
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [Farme](https://github.com/Argus583/Farme) | Цифровой маркетплейс для сельского хозяйства Кыргызстана | Java · Android · Firebase |
-| [LogiGame](https://github.com/Argus583/LogiGame) | Android game center with multiple mini-games | Java · Android |
-| [MyBook](https://github.com/Argus583/MyBook) | Android notes and book management app | Java · Android |
-| [MyCalculator](https://github.com/Argus583/MyCalculator) | Android calculator app | Java · Android |
-| [MyCanvas](https://github.com/Argus583/MyCanvas) | Android drawing app with custom views | Java · Android |
-| [MyTikTack](https://github.com/Argus583/MyTikTack) | Android Tic-Tac-Toe game | Java · Android |
-| [albums_b](https://github.com/Argus583/albums_b) | Android photo albums browser app | Java · Android |
-| [expense_manager_app_mian_speaks](https://github.com/Argus583/expense_manager_app_mian_speaks) | Android expense tracking and management app | Java · Android |
-| [IPI_json](https://github.com/Argus583/IPI_json) | Android app demonstrating JSON parsing | Java · Android |
-| [Number](https://github.com/Argus583/Number) | Android number guessing app | Java · Android |
-| [speak](https://github.com/Argus583/speak) | Android expense manager app | Java · Android |
-| [MusicMp4](https://github.com/Argus583/MusicMp4) | Android music player app | Java · Android |
+| 🛡️ [**LogSentinel**](https://github.com/Argus583/logsentinel) | Detects SQL injection, XSS, path traversal, command injection, brute force and scans in Nginx/Apache logs; maps findings to MITRE ATT&CK and OWASP Top 10; 22 tests with CI | Python · pytest · GitHub Actions |
+| 🌾 [**Farme**](https://github.com/Argus583/Farme) | Bachelor's thesis: Android marketplace connecting farmers and buyers, with Google Maps, real-time chat, push notifications and phone/Google sign-in | Java · Android · Firebase |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:58a6ff,100:1a1b27&amp;height=120&amp;section=footer" width="100%"/>
+---
+
+### 🛠 Tech stack
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=python,java,dart,flutter,androidstudio,firebase,mysql,git,githubactions,linux&theme=dark)](https://skillicons.dev)
+
+</div>
+
+**Security:** OWASP Top 10 · MITRE ATT&CK · log analysis · web attack detection
+**Languages:** Python · Java · Dart · SQL
+**Mobile & backend:** Android · Flutter · Firebase · REST APIs · Google Maps SDK
+**Tools:** Git · GitHub Actions · pytest · Linux
+
+---
+
+### 📈 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Argus583&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Argus583&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:1a1b27&height=100&section=footer" width="100%"/>
