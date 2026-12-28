@@ -42,12 +42,15 @@
 
 ---
 
-### 📈 GitHub stats
+### 🐍 Contribution snake
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Argus583&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Argus583&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Argus583/Argus583/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Argus583/Argus583/output/github-contribution-grid-snake.svg"/>
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Argus583/Argus583/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
 
